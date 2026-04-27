@@ -1,2 +1,2 @@
 # Nessus-Setup-and-Config
-This exercise will familiarize trainees with the Nessus Vulnerability Scanning tool. Trainees will be able to configure and use Nessus after completing this exercise. 
+This lab provided me with experience configuring and using the nessus scanning tool. I was able to create a new scan policy and execute that policy to see what vulnerabilities were there and how much of a threat they posed. 
